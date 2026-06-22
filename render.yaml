@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: creator-card-api
+    env: node
+    buildCommand: npm install
+    startCommand: node bootstrap.js
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: PINO_LOG_LEVEL
+        value: info
+      - key: LOG_APP_REQUEST
+        value: "1"
