@@ -19,3 +19,7 @@ endpoint-data
 
 # OS
 .DS_Store
+# Environment.env
+# Server logs and PID
+server_*.log
+server.pid
